@@ -1,26 +1,27 @@
 SELECT
-  coas~aufnr,
-  coas~ktext,
-  coas~zzaufex
-FROM coas AS coas
-WHERE EXISTS (
-  SELECT 1
-    FROM vbap
-    WHERE vbap~vkorg_ana LIKE '3%'
-      AND vbap~vkorg_ana NOT LIKE '39%'
-      AND vbap~zzweight <> ''
+  vbap~vbeln,
+  vbap~posnr,
+  vbap~zzweight,
 
-      AND (
-            "—— 不带 '-' → 按 AUFNR 匹配
-            ( vbap~zzweight NOT LIKE '%-%'
-              AND coas~aufnr =
-                  lpad( vbap~zzweight, 12, '0' ) )
+  CASE
+    WHEN coas~aufnr IS NULL THEN '未匹配'
+    ELSE '已匹配'
+  END AS match_status
 
-         OR "—— 带 '-' → 按 ZZAUFEX 匹配
-            ( vbap~zzweight LIKE '%-%'
-              AND coas~zzaufex = vbap~zzweight )
-          )
-).
+FROM vbap AS vbap
+LEFT JOIN coas AS coas
+  ON (
+        ( vbap~zzweight NOT LIKE '%-%'
+          AND coas~aufnr =
+              lpad( vbap~zzweight, 12, '0' ) )
+
+     OR ( vbap~zzweight LIKE '%-%'
+          AND coas~zzaufex = vbap~zzweight )
+     )
+
+WHERE vbap~vkorg_ana LIKE '3%'
+  AND vbap~vkorg_ana NOT LIKE '39%'
+  AND vbap~zzweight <> ''.
 
 
 SELECT 
