@@ -43,7 +43,8 @@ SELECT
   AND 
       matdoc~mblnr = '4901061840'    
   AND 
-      matdoc~bwart IN ( '261', '262','Z09','Z10','Z05','Z06','531','532','Z61','Z62' )    
+      matdoc~bwart IN ( '261', '262','Z09','Z10','Z05','Z06','531','532','Z61','Z62' )   
+ // 根据检验单日期取最新的检验单       
   AND 
      qave~vdatum = ( SELECT MAX( qave2~vdatum )
       FROM qals AS qals2
