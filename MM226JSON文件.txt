@@ -1,0 +1,62 @@
+{
+    "HEAD": {
+        "INTF_ID": "MM226",
+        "SRC_SYSTEM": "SAP",
+        "DEST_SYSTEM": "OA",
+        "SRC_MSGID": "3D2C8BCAED501FD1889B866F7E2C1B54",
+        "BACKUP1": "104396",
+        "BACKUP2": "物料转换业务单据|MG100120260314001",
+        "BACKUP3": "MM226"
+    },
+    "BODY": [
+        {
+            "ZBILLNUM": "MG100120260314001",
+            "WERKS": "1001",
+            "NAME1": "湖南湘大饲料厂",
+            "ZGRUND": 1,
+            "ZGRUNDTXT": "物料升级使用",
+            "ZNOTE": "",
+            "ZTJGH": "104396",
+            "ZTJDATE": "2026-03-16",
+            "ZRSV01": "",
+            "ZRSV02": "",
+            "ZRSV03": "",
+            "ZRSV04": "",
+            "ZRSV05": "",
+            "ZRSV06": "",
+            "ZRSV07": "",
+            "ZRSV08": "",
+            "ITEM": [
+                {
+                    "ZMARA1": "000000000000000027",
+                    "ZMAKT1": "中段",
+                    "ZMATKL1": "",
+                    "ZWGBEZ1": "",
+                    "ZLGORT1": "1203",
+                    "ZLGOBE1": "湖南湘大3号筒仓",
+                    "ZMARA2": "000000000000000024",
+                    "ZMAKT2": "白条",
+                    "ZMATKL2": "",
+                    "ZWGBEZ2": "",
+                    "ZLGORT2": "1002",
+                    "ZLGOBE2": "湖南湘大无价值原料库",
+                    "ZMENGE": 50.000,
+                    "ZCHARG": "11",
+                    "ZSOBKZ": "E",
+                    "ZKUNNR": "0000001456",
+                    "ZNAME1": "成都唐人神湘大骆驼饲料有限公司",
+                    "ZRSV01": "",
+                    "ZRSV02": "",
+                    "ZRSV03": "",
+                    "ZRSV04": "",
+                    "ZRSV05": "",
+                    "ZRSV06": "",
+                    "ZRSV07": "",
+                    "ZRSV08": "",
+                    "ZRSV09": "",
+                    "ZRSV010": ""
+                }
+            ]
+        }
+    ]
+}
